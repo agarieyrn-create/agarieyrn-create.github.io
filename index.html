@@ -80,7 +80,8 @@ body{overflow-x:hidden}
   li,li.has-thumb{grid-template-columns:1fr}
   .thumb{max-width:360px}
   .go{justify-self:start}
-  .works-slider{--gap:12px}
+  .works-slider{--card:calc(100vw - 96px);--gap:10px}
+  .is-ready .slide:not(.is-active){transform:scale(.96)}
   .card-body{padding:18px 18px 20px}
   .card-body h3{font-size:17px}
   .card-body p{font-size:14px}
@@ -144,7 +145,7 @@ body{overflow-x:hidden}
     <section class="works-slider" data-slider aria-labelledby="sec-design">
       <h2 id="sec-design">デザイン制作サンプル（架空の店舗・商品）<span class="sec-count">10件</span></h2>
       <div class="slider-tools">
-        <p class="slider-hint">横にスライドするか、矢印ボタンで1件ずつ切り替えられます。</p>
+        <p class="slider-hint">横にスライドして1件ずつ見られます。</p>
         <button type="button" class="slider-mode" aria-pressed="false">一覧で見る</button>
       </div>
       <div class="slider-viewport">
@@ -271,7 +272,7 @@ body{overflow-x:hidden}
     <section class="works-slider" data-slider aria-labelledby="sec-industry">
       <h2 id="sec-industry">業種別サンプルサイト（架空の店舗・会社）<span class="sec-count">11件</span></h2>
       <div class="slider-tools">
-        <p class="slider-hint">横にスライドするか、矢印ボタンで1件ずつ切り替えられます。</p>
+        <p class="slider-hint">横にスライドして1件ずつ見られます。</p>
         <button type="button" class="slider-mode" aria-pressed="false">一覧で見る</button>
       </div>
       <div class="slider-viewport">
