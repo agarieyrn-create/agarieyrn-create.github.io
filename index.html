@@ -517,8 +517,11 @@ body{overflow-x:hidden}
       cur=i;
       slides.forEach(function(s,k){s.classList.toggle("is-active",k===i);});
       now.textContent=i+1;
+      var hadFocus=document.activeElement;
       prev.disabled=i===0;
       next.disabled=i===slides.length-1;
+      if(hadFocus===prev&&prev.disabled)next.focus();
+      if(hadFocus===next&&next.disabled)prev.focus();
     }
     function nearest(){
       var c=track.scrollLeft+track.clientWidth/2,best=0,bd=Infinity;
