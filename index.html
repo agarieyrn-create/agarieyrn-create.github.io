@@ -46,7 +46,8 @@ body{overflow-x:hidden}
 .works-slider{--card:min(600px,calc(100vw - 88px));--gap:24px;--side:max(0px,calc((100vw - var(--card)) / 2 - var(--gap)))}
 .works-slider h2{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
 .sec-count{flex:none;letter-spacing:.06em}
-.slider-hint{margin-top:14px;font-size:13px;color:var(--mute)}
+.slider-tools{display:flex;align-items:baseline;justify-content:space-between;gap:12px 20px;margin-top:14px}
+.slider-hint{font-size:13px;color:var(--mute)}
 .slider-viewport{margin:0 calc(50% - 50vw)}
 .slider-track{position:relative;display:flex;gap:var(--gap);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;padding:22px 0 6px;outline:none}
 .slider-track::-webkit-scrollbar{display:none}
@@ -60,21 +61,19 @@ body{overflow-x:hidden}
 .card-body .host{margin:10px 0 20px}
 .card-body .go{align-self:flex-start;margin-top:auto}
 .slider-track:focus-visible .is-active .card{outline:2px solid var(--accent);outline-offset:3px}
-.slider-nav{position:relative;display:flex;align-items:center;justify-content:center;gap:14px;margin-top:22px}
+.slider-nav{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:22px}
 .slider-btn{display:grid;place-items:center;width:48px;height:48px;padding:0;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
 .slider-btn:hover:not(:disabled){background:var(--ink);color:var(--paper)}
 .slider-btn:disabled{opacity:.25;cursor:default}
 .slider-btn:focus-visible,.slider-mode:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .slider-count{min-width:8.5em;text-align:center;font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
 .slider-count b{margin:0 .2em;font-size:22px;font-weight:700;color:var(--ink)}
-.slider-mode{position:absolute;right:0;padding:4px 0;border:0;border-bottom:1px solid var(--ink);background:none;color:var(--ink);font:inherit;font-size:13px;cursor:pointer}
-.nav-break{display:none}
+.slider-mode{flex:none;margin-left:auto;padding:4px 0;border:0;border-bottom:1px solid var(--ink);background:none;color:var(--ink);font:inherit;font-size:13px;cursor:pointer}
 .is-list .slider-viewport{margin:0}
 .is-list .slider-track{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;overflow:visible;scroll-snap-type:none;padding-top:22px}
 .is-list .slider-track::before,.is-list .slider-track::after{display:none}
 .is-list .slide{opacity:1!important;transform:none!important}
-.is-list .slider-hint,.is-list .slider-btn,.is-list .slider-count,.is-list .nav-break{display:none}
-.is-list .slider-mode{position:static}
+.is-list .slider-hint,.is-list .slider-nav{display:none}
 @media(max-width:640px){
   :root{--gutter:20px}
   header{padding:72px 0 40px}
@@ -85,9 +84,6 @@ body{overflow-x:hidden}
   .card-body{padding:18px 18px 20px}
   .card-body h3{font-size:17px}
   .card-body p{font-size:14px}
-  .slider-nav{flex-wrap:wrap;row-gap:10px}
-  .nav-break{display:block;flex-basis:100%;height:0}
-  .slider-mode{position:static}
   .is-list .slider-track{grid-template-columns:1fr}
 }
 </style>
@@ -147,7 +143,10 @@ body{overflow-x:hidden}
 
     <section class="works-slider" data-slider aria-labelledby="sec-design">
       <h2 id="sec-design">デザイン制作サンプル（架空の店舗・商品）<span class="sec-count">10件</span></h2>
-      <p class="slider-hint">横にスライドするか、矢印ボタンで1件ずつ切り替えられます。</p>
+      <div class="slider-tools">
+        <p class="slider-hint">横にスライドするか、矢印ボタンで1件ずつ切り替えられます。</p>
+        <button type="button" class="slider-mode" aria-pressed="false">一覧で見る</button>
+      </div>
       <div class="slider-viewport">
         <ul class="slider-track" tabindex="0" aria-roledescription="カルーセル" aria-label="デザイン制作サンプル（架空の店舗・商品）">
           <li class="slide" aria-roledescription="スライド" aria-label="10件中1件目">
@@ -266,14 +265,15 @@ body{overflow-x:hidden}
         <button type="button" class="slider-btn" data-dir="-1" aria-label="前の作品"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
         <p class="slider-count" aria-live="polite"><span class="count-total">10</span>件中<b class="count-now">1</b>件目</p>
         <button type="button" class="slider-btn" data-dir="1" aria-label="次の作品"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
-        <span class="nav-break" aria-hidden="true"></span>
-        <button type="button" class="slider-mode" aria-pressed="false">一覧で見る</button>
       </div>
     </section>
 
     <section class="works-slider" data-slider aria-labelledby="sec-industry">
       <h2 id="sec-industry">業種別サンプルサイト（架空の店舗・会社）<span class="sec-count">11件</span></h2>
-      <p class="slider-hint">横にスライドするか、矢印ボタンで1件ずつ切り替えられます。</p>
+      <div class="slider-tools">
+        <p class="slider-hint">横にスライドするか、矢印ボタンで1件ずつ切り替えられます。</p>
+        <button type="button" class="slider-mode" aria-pressed="false">一覧で見る</button>
+      </div>
       <div class="slider-viewport">
         <ul class="slider-track" tabindex="0" aria-roledescription="カルーセル" aria-label="業種別サンプルサイト（架空の店舗・会社）">
           <li class="slide" aria-roledescription="スライド" aria-label="11件中1件目">
@@ -403,8 +403,6 @@ body{overflow-x:hidden}
         <button type="button" class="slider-btn" data-dir="-1" aria-label="前の作品"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
         <p class="slider-count" aria-live="polite"><span class="count-total">11</span>件中<b class="count-now">1</b>件目</p>
         <button type="button" class="slider-btn" data-dir="1" aria-label="次の作品"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
-        <span class="nav-break" aria-hidden="true"></span>
-        <button type="button" class="slider-mode" aria-pressed="false">一覧で見る</button>
       </div>
     </section>
 
