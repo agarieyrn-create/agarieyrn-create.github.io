@@ -554,8 +554,12 @@ body{overflow-x:hidden}
       var k=slides.indexOf(s);
       if(k!==cur){e.preventDefault();goTo(k);}
     },true);
+    /* キーボードのTabで端の作品に移ったときだけ中央に寄せる（マウスで押したときは上のクリック処理に任せる） */
     track.addEventListener("focusin",function(e){
       if(isList())return;
+      var kb=true;
+      try{kb=e.target.matches(":focus-visible");}catch(err){}
+      if(!kb)return;
       var s=e.target.closest(".slide");
       if(s&&slides.indexOf(s)!==cur)goTo(slides.indexOf(s));
     });
