@@ -107,30 +107,54 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:920px){.genre-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){:root{--gutter:17px}header{padding:50px 0 12px}.genre-nav div{gap:4px 15px}.genre-nav a{font-size:13px}.genre-grid{grid-template-columns:1fr;gap:10px}.genre-grid .card{display:grid;grid-template-columns:minmax(0,34%) minmax(0,1fr);}.genre-grid .card-img{display:flex}.genre-grid .card-img img{height:100%;min-height:115px;border:0;border-right:1px solid var(--line)}.genre-grid .card-body{padding:11px 12px}.genre-grid .card-body h3{font-size:14px}.genre-grid .card-body p{font-size:12px;margin-bottom:7px}.genre-grid .go{font-size:12px;padding:5px 10px}}
 
+
+.line-contact{display:inline-block;background:#087044;color:white;font:700 15px/1.5 "Noto Sans JP",sans-serif;text-decoration:none;padding:13px 21px;border-radius:5px}
+.line-contact:hover,.line-contact:focus-visible{background:#054b31}
+.ask-work{margin:32px 0;padding:28px 0;border-block:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.ask-work strong{font-size:clamp(18px,3vw,24px);font-family:"Noto Serif JP",serif}
+.ask-work p{font-size:14px;margin-top:6px;max-width:38em}
+
+header{padding-top:30px}
+header p.label{margin:0;color:#81412e}
+.intro-row,.jump-row{display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px}
+.intro-row{justify-content:space-between;margin-bottom:20px}
+header h1{font-size:clamp(25px,4vw,44px);letter-spacing:-.025em}
+header h1 span{display:inline-block}
+header .lead{max-width:48em;margin-top:10px}
+.jump-row a{font-size:14px;font-weight:700;text-underline-offset:5px;padding:9px 0}
+.pick-label{font-size:14px;margin:20px 0 10px;letter-spacing:.06em}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.picks a{display:block;text-decoration:none;font-size:14px;line-height:1.6}
+.picks img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.picks b{display:block;font:700 19px/1.6 "Noto Serif JP",serif;margin:9px 0 3px}
+.picks a:hover b,.picks a:focus-visible b{color:#923c26;text-decoration:underline}
+@media(max-width:700px){
+header{padding-top:17px}.intro-row{margin-bottom:16px}.intro-row .line-contact{font-size:13px;padding:12px}
+header .lead{font-size:14px}.jump-row{gap:14px}.jump-row a{font-size:13px}
+.picks{grid-template-columns:1fr;gap:10px}.picks a{display:grid;grid-template-columns:39% 1fr;gap:13px;align-items:center;font-size:13px}
+.picks b{margin:0 0 4px;font-size:16px}.pick-label{margin-top:10px}
+}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <p class="label">WORKS</p>
-    <h1>Webと業務改善の制作実績</h1>
-    <p class="lead">これまでに作ったWebサイトと、GAS・AIを使った業務改善ツールです。公開中のサイトやデモは、そのまま確認できます。</p>
-    <nav class="genre-nav" aria-label="ジャンルから探す"><b>ジャンルから探す</b><div><a href="#real-work">実案件<small>4</small></a><a href="#food-stay">飲食・宿泊<small>7</small></a><a href="#beauty-health">美容・医療・フィットネス<small>6</small></a><a href="#housing">住宅・不動産<small>3</small></a><a href="#company-local">企業・地域のサービス<small>6</small></a><a href="#sales">商品LP・ネットショップ<small>3</small></a><a href="#media">教室・メディア・イベント<small>5</small></a><a href="#tools">ツール・アプリの紹介<small>1</small></a><a href="#workflow-demos">予約・勤怠システム<small>4</small></a></div></nav>
+    <div class="intro-row"><p class="label">WORKS</p><a class="line-contact" href="https://line.me/R/ti/p/@876zyeok" target="_blank" rel="noopener noreferrer">公式LINEで相談する ↗</a></div>
+    <h1><span>お店のサイト制作と、</span><span>日々の業務改善。</span></h1>
+    <p class="lead">メニューや料金が伝わるホームページから、予約の転記や帳票づくりを減らす仕組みまで作ります。</p>
+    <div class="jump-row"><a href="#web-works">店舗サイトを見る ↓</a><a href="#real-work">業務改善の事例を見る ↓</a></div>
+    <p class="pick-label"><strong>触って試せる代表作</strong>　架空の店舗・企業のデモ</p>
+    <div class="picks"><a href="/izakaya-lp/"><img width="800" height="500" src="thumbs/izakaya-lp.webp" alt=""><span><b>まるあかり ↗</b>人数を変えて宴会の総額を試算</span></a>
+<a href="/tane-renovation/"><img width="800" height="500" src="thumbs/tane-renovation.webp" alt=""><span><b>TANE ↗</b>同じ部屋の改修前後を見比べる</span></a>
+<a href="/samplesite/kintai/"><img width="800" height="500" src="thumbs/samplesite-kintai.webp" alt=""><span><b>ひなた商事 ↗</b>社員の休暇申請から承認まで試す</span></a></div>
+    <nav class="genre-nav" aria-label="ジャンルから探す"><b>ジャンルから探す</b><div><a href="#real-work">実案件<small>3</small></a><a href="#app-cases">業務アプリ事例集</a><a href="#food-stay">飲食・宿泊<small>7</small></a><a href="#beauty-health">美容・医療・フィットネス<small>6</small></a><a href="#housing">住宅・不動産<small>3</small></a><a href="#company-local">企業・地域のサービス<small>6</small></a><a href="#sales">商品LP・ネットショップ<small>3</small></a><a href="#media">教室・メディア・イベント<small>5</small></a><a href="#tools">ツール・アプリの紹介<small>1</small></a><a href="#workflow-demos">予約・勤怠システム<small>4</small></a></div></nav>
   </header>
 
   <main>
     <section id="real-work">
-      <h2>制作実績（実案件）</h2>
+      <h2>業務改善の実案件（3件）</h2>
       <ul>
-        <li class="has-thumb">
-          <a class="thumb" href="https://agarieyrn-create.github.io/gyomu-portfolio/" tabindex="-1" aria-hidden="true"><img src="thumbs/gyomu-portfolio.webp?v=demo-anon" width="800" height="500" alt="" loading="lazy" decoding="async"></a>
-          <div>
-            <h3>業務改善とWebアプリ制作 Portfolio</h3>
-            <p>予約・顧客管理・帳票・LINE連携・AI運用など、業務改善Webアプリの制作事例を、画面と考え方といっしょにまとめたポートフォリオ（6事例）。</p>
-            <span class="host">agarieyrn-create.github.io/gyomu-portfolio</span>
-          </div>
-          <a class="go" href="https://agarieyrn-create.github.io/gyomu-portfolio/">サイトを見る</a>
-        </li>
+        
         <li>
           <div>
             <h3>司法書士事務所向け AI面談記録作成ツール</h3>
@@ -155,8 +179,18 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
       </ul>
     </section>
 
+    <section id="app-cases"><h2>業務アプリ事例集</h2><ul><li class="has-thumb">
+          <a class="thumb" href="https://agarieyrn-create.github.io/gyomu-portfolio/" tabindex="-1" aria-hidden="true"><img src="thumbs/gyomu-portfolio.webp?v=demo-anon" width="800" height="500" alt="" loading="lazy" decoding="async"></a>
+          <div>
+            <h3>画面で見る6つの制作事例</h3>
+            <p>予約・顧客管理・帳票・LINE連携・AI運用など、業務改善Webアプリの制作事例を、画面と考え方といっしょにまとめたポートフォリオ（6事例）。</p>
+            
+          </div>
+          <a class="go" href="https://agarieyrn-create.github.io/gyomu-portfolio/">事例集を開く</a>
+        </li></ul></section>
+    <aside class="ask-work"><div><strong>今の作業、どこから減らせそうですか？</strong><p>「予約を受けるたびに、別の表に転記しています」など、普段の手順を一つ教えてください。お客様の個人情報は不要です。</p></div><a class="line-contact" href="https://line.me/R/ti/p/@876zyeok" target="_blank" rel="noopener noreferrer">公式LINEで相談する ↗</a></aside>
     <div id="sec-web-demos" class="catalog-intro">
-      <h2 id="web-works">Web制作デモ</h2>
+      <h2 id="web-works">Web制作デモ（架空サイト）</h2>
       <p>業種から選べる架空サイトと制作例。各カードからデモを直接開けます。</p>
     </div>
     <section class="genre" id="food-stay" aria-labelledby="food-stay-heading">
@@ -504,6 +538,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
         </li>
       </ul>
     </section>
+  <aside class="ask-work"><div><strong>気になる作品はありましたか？</strong><p>友だち追加後に「まるあかりのようなサイトを作りたい」など、作品名やご希望を一言お送りください。</p></div><a class="line-contact" href="https://line.me/R/ti/p/@876zyeok" target="_blank" rel="noopener noreferrer">公式LINEで相談する ↗</a></aside>
   </main>
 
   <footer>
