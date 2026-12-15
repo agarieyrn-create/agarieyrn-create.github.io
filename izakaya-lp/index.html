@@ -25,7 +25,14 @@ h1,h2,h3{line-break:strict;text-wrap:balance;overflow-wrap:anywhere}
 a.pf-home{font:500 13px/1.5 system-ui,sans-serif;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:720px){.pf-path{justify-content:flex-start;gap:5px 16px;font-size:14px}.pf-path a:has(img){width:100%}.pf-path a img{width:25%;max-width:100px}h1,h2,h3{word-break:normal}html{scroll-padding-top:80px}}
 </style>
-</head>
+<style>
+.pf-path{background:#191919;color:#f7eee4;padding:clamp(18px,3vw,38px) 5%;gap:10px clamp(22px,5vw,90px);letter-spacing:.05em}
+.pf-path a:not(.pf-home){font-size:clamp(14px,1.35vw,18px);min-height:48px;line-height:1.6;letter-spacing:.025em}
+.pf-path a img{width:clamp(90px,11vw,160px);}
+.pf-path a:focus-visible,.pf-home:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+@media(max-width:720px){.pf-path{gap:6px 18px}.pf-path a img{width:23%;max-width:78px}.pf-path a:not(.pf-home){font-size:14px}.pf-path a:has(img)+a:has(img){padding-top:8px;border-top:1px solid #8884}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important;transition:none!important}html{scroll-behavior:auto!important}}
+</style></head>
 <body>
 <p class="demo">架空の店舗によるデザイン制作例です</p>
 <header><div class="wrap"><a class="brand" href="#top">まるあかり</a><nav><a href="#menu">料理</a><a href="#seats">お席</a><a href="#course">宴会・料金</a><a href="#info">店舗情報</a><a class="btn-s" href="#" data-link="tel">電話で予約</a></nav></div></header>
@@ -37,7 +44,7 @@ a.pf-home{font:500 13px/1.5 system-ui,sans-serif;text-decoration:underline;text-
       <div class="copy">
         <p class="sub">那覇市｜炭火居酒屋</p>
         <h1>今日の疲れは、<br>炭火の前で。</h1>
-        <p class="lead">焼き鳥と島の料理を、カウンターでも、仲間との宴会でも。</p>
+        <p class="lead">一人なら焼き台の前のカウンターへ。仲間と集まる夜は、お一人3,500円からの宴会コースを。</p>
         <p class="hours">17:00〜23:00（L.O. 22:15）／水曜定休</p>
         <div class="actions"><a class="btn primary" href="#" data-link="tel">電話で予約する　098-000-0000</a><a class="btn ghost" href="#course">宴会の総額を試算</a></div>
       </div>
@@ -46,8 +53,8 @@ a.pf-home{font:500 13px/1.5 system-ui,sans-serif;text-decoration:underline;text-
 
   
 <div class="pf-path"><a href="#course"><img src="img/enkai.webp" alt="" loading="lazy" decoding="async">宴会の総額を試算 →</a>
-<a href="#seats"><img src="img/zashiki.webp" alt="" loading="lazy" decoding="async">人数に合う席を探す →</a>
-<a class="pf-home" href="https://agarieyrn-create.github.io/#work-izakaya-lp">← 制作実績一覧に戻る</a></div>
+<a href="#seats"><img src="img/zashiki.webp" alt="" loading="lazy" decoding="async">カウンター・テーブル・座敷 →</a>
+</div>
 <section class="sec" id="about">
     <div class="wrap">
       <div class="split">
