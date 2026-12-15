@@ -134,7 +134,15 @@ header .lead{font-size:14px}.jump-row{gap:14px}.jump-row a{font-size:13px}
 .picks{grid-template-columns:1fr;gap:10px}.picks a{display:grid;grid-template-columns:39% 1fr;gap:13px;align-items:center;font-size:13px}
 .picks b{margin:0 0 4px;font-size:16px}.pick-label{margin-top:10px}
 }
-[id^="work-"]{scroll-margin-top:24px}[id^="work-"]:target{outline:2px solid #99503b;outline-offset:4px}h2,h3{text-wrap:balance;line-break:strict}</style>
+[id^="work-"]{scroll-margin-top:24px}[id^="work-"]:target{outline:2px solid #99503b;outline-offset:4px}h2,h3{text-wrap:balance;line-break:strict}#workflow-demos .demo-intro{margin:16px 0 0;max-width:54em;font-size:15px;color:#4a453f}
+#workflow-demos .benefit{font-weight:700;color:var(--ink);margin:9px 0 2px}
+#workflow-demos .trial{margin-top:12px;padding:8px 12px;background:#f5efe7;border-left:3px solid var(--accent);font-size:14px}
+#workflow-demos .trial strong{display:block;color:#843729}
+#workflow-demos details{max-width:32em;font-size:14px}
+#workflow-demos summary{cursor:pointer;color:#843729;padding:10px 0;font-weight:600}
+#workflow-demos details p{margin:0 0 8px;font-size:14px}
+#workflow-demos li>div{min-width:0;overflow-wrap:anywhere}
+</style>
 <style>header .intro-row .label{letter-spacing:.03em;font-weight:700}#genres{scroll-margin-top:18px}@media(max-width:480px){header .intro-row .label{font-size:10px}.intro-row{gap:6px}.intro-row .line-contact{font-size:12px;padding:12px 9px}}</style></head>
 <body>
 <div class="wrap">
@@ -158,21 +166,21 @@ header .lead{font-size:14px}.jump-row{gap:14px}.jump-row a{font-size:13px}
         <li>
           <div>
             <h3>司法書士事務所向け AI面談記録作成ツール</h3>
-            <p>面談の文字起こしをAIで要約し、kintoneへ記録する文章を整えるWindowsツール。事務所向け初回版を納品し、3名で利用中。</p>
+            <p>面談後に長い会話の記録を読み返す負担を減らすため、AIが要点をまとめ、事務所の業務管理システム（kintone）に記入する下書きを作ります。事務所の3名が利用中です。</p>
             <span class="host">Windowsアプリ / kintone参照連携（画面・データ非公開）</span>
           </div>
         </li>
         <li>
           <div>
             <h3>共有フォルダのExcel更新をPDFへ反映</h3>
-            <p>同じ共有フォルダを使う4名向けに、Excelの更新内容をPDFへ反映する処理を実装。必要な時に1回実行する運用で動作を確認。</p>
+            <p>4名で共有するExcelファイルを更新したあと、必要なときにツールを一度実行すると、変更内容がPDFにも反映されます。ファイルごとにPDFを書き出す手間を減らせます。</p>
             <span class="host">Python / Windows / 共有フォルダ運用</span>
           </div>
         </li>
         <li>
           <div>
             <h3>紙カルテのOCR取込・台帳化（GAS）</h3>
-            <p>Google Drive内のPDF・画像をOCRし、抽出した情報をスプレッドシートに登録。テンプレート出力に加え、重複候補や処理エラーも記録します。</p>
+            <p>Googleドライブに保存した紙カルテの画像やPDFから文字を読み取り、必要な項目を一覧表に転記します。重複の可能性があるものや読み取りに失敗したものは、あとから確認できます。</p>
             <span class="host">Google Apps Script / Drive OCR / Sheets（画面・データ非公開）</span>
           </div>
         </li>
@@ -499,49 +507,61 @@ header .lead{font-size:14px}.jump-row{gap:14px}.jump-row a{font-size:13px}
     </section>
     <section id="workflow-demos">
       <h2>予約・勤怠・在庫管理のデモ</h2>
+      <p class="demo-intro">架空のデータで、仕事の流れを体験できます。操作はお使いのブラウザ内だけに保存され、実際の予約や申請は届きません。個人情報は入力せず、画面を切り替えるときは同じブラウザをお使いください。</p>
+      <p class="demo-intro">在庫管理・勤怠・ペットサロン・鍼灸院の4件は、Googleのサービスを使って作業を自動化する仕組み（Google Apps Script、略称GAS）を、ブラウザで試せるようにしたものです。</p>
       <ul>
         <li class="has-thumb" id="work-samplesite-zaiko">
           <a class="thumb" href="https://agarieyrn-create.github.io/samplesite/zaiko/" tabindex="-1" aria-hidden="true"><img alt="" width="800" height="500" loading="lazy" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22500%22%3E%3Crect%20width%3D%22800%22%20height%3D%22500%22%20fill%3D%22%23f3f5f2%22%2F%3E%3Cpath%20fill%3D%22%23123d34%22%20d%3D%22M0%200H800V85H0Z%22%2F%3E%3Cg%20font-family%3D%22sans-serif%22%20font-weight%3D%22bold%22%3E%3Ctext%20x%3D%2244%22%20y%3D%2257%22%20fill%3D%22white%22%20font-size%3D%2236%22%3E%E5%82%99%E5%93%81%E7%AE%A1%E7%90%86%E5%AE%A4%E3%80%80%2F%E3%80%80%E5%9C%A8%E5%BA%AB%E3%83%9C%E3%83%BC%E3%83%89%3C%2Ftext%3E%3Cg%20transform%3D%22translate(42%20120)%22%3E%3Crect%20width%3D%22716%22%20height%3D%2298%22%20rx%3D%2212%22%20fill%3D%22white%22%2F%3E%3Ctext%20x%3D%2222%22%20y%3D%2260%22%20fill%3D%22%23123d34%22%20font-size%3D%2232%22%3E%E3%83%9C%E3%83%BC%E3%83%AB%E3%83%9A%E3%83%B3%EF%BC%88%E9%BB%92%EF%BC%89%3C%2Ftext%3E%3Ctext%20x%3D%22365%22%20y%3D%2256%22%20fill%3D%22%23123d34%22%20font-size%3D%2240%22%3E23%3C%2Ftext%3E%3Cpath%20d%3D%22M365%2074h98%22%20stroke%3D%22%2326846e%22%20stroke-width%3D%229%22%2F%3E%3Ctext%20x%3D%22575%22%20y%3D%2261%22%20fill%3D%22%2314654f%22%20font-size%3D%2229%22%3E%E6%AD%A3%E5%B8%B8%3C%2Ftext%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(42%20232)%22%3E%3Crect%20width%3D%22716%22%20height%3D%2298%22%20rx%3D%2212%22%20fill%3D%22white%22%2F%3E%3Ctext%20x%3D%2222%22%20y%3D%2260%22%20fill%3D%22%23123d34%22%20font-size%3D%2232%22%3EA4%E3%82%B3%E3%83%94%E3%83%BC%E7%94%A8%E7%B4%99%3C%2Ftext%3E%3Ctext%20x%3D%22365%22%20y%3D%2256%22%20fill%3D%22%23123d34%22%20font-size%3D%2240%22%3E4%3C%2Ftext%3E%3Cpath%20d%3D%22M365%2074h60%22%20stroke%3D%22%23d0802a%22%20stroke-width%3D%229%22%2F%3E%3Ctext%20x%3D%22575%22%20y%3D%2261%22%20fill%3D%22%239a4c00%22%20font-size%3D%2229%22%3E%E8%A6%81%E8%A3%9C%E5%85%85%3C%2Ftext%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(42%20344)%22%3E%3Crect%20width%3D%22716%22%20height%3D%2298%22%20rx%3D%2212%22%20fill%3D%22white%22%2F%3E%3Ctext%20x%3D%2222%22%20y%3D%2260%22%20fill%3D%22%23123d34%22%20font-size%3D%2232%22%3E%E3%82%AF%E3%83%AA%E3%82%A2%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%3C%2Ftext%3E%3Ctext%20x%3D%22365%22%20y%3D%2256%22%20fill%3D%22%23123d34%22%20font-size%3D%2240%22%3E68%3C%2Ftext%3E%3Cpath%20d%3D%22M365%2074h150%22%20stroke%3D%22%2326846e%22%20stroke-width%3D%229%22%2F%3E%3Ctext%20x%3D%22575%22%20y%3D%2261%22%20fill%3D%22%2314654f%22%20font-size%3D%2229%22%3E%E6%AD%A3%E5%B8%B8%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E"></a>
-          <div><h3>備品管理室｜在庫管理ツール（GAS）</h3>
-          <p>ボールペンを3本出庫すると、在庫が安全在庫の20本に達します。「要補充」で対象商品を絞り、入庫後の残数と履歴まで確認できます。架空の事務用品を使ったブラウザ版です。</p>
-          <span class="host">Google Apps Script / Google スプレッドシート</span></div>
-          <a class="go" href="https://agarieyrn-create.github.io/samplesite/zaiko/">デモを試す</a>
+          <div><h3>備品管理室｜在庫管理ツール</h3>
+          <p class="benefit">備品の残りと補充時期をひと目で確認</p>
+            <p>備品を使うたびに数量を記録すると、残りの数が自動で変わります。総務担当者は「要補充」を押すだけで、買い足すものを確認できます。</p>
+            <p class="trial"><strong>まずはここから</strong>最初の画面で「記録する」を押すと、ボールペンが23本から20本に減り、「要補充」に変わります。</p>
+            <details><summary>補充と履歴の確認方法</summary><p>「要補充」でボールペンを選び、「入庫」に切り替えて3本と入力します。「記録する」を押すと残りは23本に戻り、出し入れの両方が履歴に残ります。</p></details></div>
+          <a class="go" href="https://agarieyrn-create.github.io/samplesite/zaiko/" aria-label="備品の残りと補充時期をひと目で確認のデモを開く">在庫デモを試す</a>
         </li>
         <li class="has-thumb" id="work-samplesite-yoyaku">
           <a class="thumb" href="https://agarieyrn-create.github.io/samplesite/yoyaku/" tabindex="-1" aria-hidden="true"><img src="thumbs/samplesite-yoyaku.webp" width="800" height="500" alt="" loading="lazy" decoding="async"></a>
           <div>
             <h3>旬彩 こよみ｜和食店の予約システム</h3>
-            <p>空席カレンダーからの予約画面と、席ごとのタイムラインで見る店側の予約台帳。Webで入れた予約がそのまま台帳に入る提案用デモです。（架空の店舗）</p>
-            <span class="host">agarieyrn-create.github.io/samplesite/yoyaku</span>
+            <p class="benefit">電話とネットの予約を一つの台帳に</p>
+            <p>飲食店でネット予約を紙の台帳に書き写す手間を省けます。店員が電話予約を入力すると、お客様に見える空席も更新されます。</p>
+            <p class="trial"><strong>まずはここから</strong>人数と日時を選び、架空の情報で予約します。完了画面の「店側の台帳で見る」から、選んだ席と時間を確認できます。</p>
+            <details><summary>電話予約の反映を試す方法</summary><p>店側の「＋ 電話予約を入れる」で予約を追加し、「お客様の予約画面」で同じ日の空席を見比べてください。予約確認のメールやSMSは届きません。</p></details>
           </div>
-          <a class="go" href="https://agarieyrn-create.github.io/samplesite/yoyaku/">サイトを見る</a>
+          <a class="go" href="https://agarieyrn-create.github.io/samplesite/yoyaku/reserve.html" aria-label="電話とネットの予約を一つの台帳にのデモを開く">予約画面を試す</a>
         </li>
         <li class="has-thumb" id="work-samplesite-kintai">
           <a class="thumb" href="https://agarieyrn-create.github.io/samplesite/kintai/" tabindex="-1" aria-hidden="true"><img src="thumbs/samplesite-kintai.webp" width="800" height="500" alt="" loading="lazy" decoding="async"></a>
           <div>
             <h3>ひなた商事｜勤怠管理システム</h3>
-            <p>打刻・打刻忘れの修正・休暇申請と上長の承認・残業と36協定の注意表示までをブラウザで試せるデモ。Google Apps Script で作ったシステムの画面をそのまま使っています。（架空の会社）</p>
-            <span class="host">agarieyrn-create.github.io/samplesite/kintai</span>
+            <p class="benefit">出退勤の記録から休暇の承認まで</p>
+            <p>社員は出勤・退勤の時刻を記録し、有給休暇の残り日数を確認できます。上長は部下の申請を一覧で確認できるので、紙の申請書を回す手間が省けます。</p>
+            <p class="trial"><strong>まずはここから</strong>「一般社員」を選び、出勤ボタンを押してみてください。記録した時刻が画面に表示されます。</p>
+            <details><summary>社員と上長を切り替えて試す方法</summary><p>一般社員の「休暇申請」で、まだ申請していない平日を選んで申請します。ログアウトして「上長」に切り替え、申請者と日付を確認して承認します。社員に戻ると結果を確認できます。</p></details>
           </div>
-          <a class="go" href="https://agarieyrn-create.github.io/samplesite/kintai/">サイトを見る</a>
+          <a class="go" href="https://agarieyrn-create.github.io/samplesite/kintai/" aria-label="出退勤の記録から休暇の承認までのデモを開く">勤怠デモを試す</a>
         </li>
         <li class="has-thumb" id="work-samplesite-trimming">
           <a class="thumb" href="https://agarieyrn-create.github.io/samplesite/trimming/" tabindex="-1" aria-hidden="true"><img src="thumbs/samplesite-trimming.webp" width="800" height="500" alt="" loading="lazy" decoding="async"></a>
           <div>
             <h3>ペットサロン ふわもこ｜トリミング予約システム</h3>
-            <p>ペットの登録、空き枠カレンダーからの予約、日時変更・キャンセルをお客様側で、承認・電話予約の代理入力・予約枠の作成をお店側で試せるデモ。Google Apps Script で作ったシステムの画面をそのまま使っています。（架空の店舗）</p>
-            <span class="host">agarieyrn-create.github.io/samplesite/trimming</span>
+            <p class="benefit">その場で確定する予約と、お店が確認する予約を振り分け</p>
+            <p>ペットサロンで、再来店の犬の予約はすぐに確定します。初めての利用や猫の予約は、スタッフが内容を確認してから受け付けます。</p>
+            <p class="trial"><strong>まずはここから</strong>「山田 花子」さんを選び、犬のココの「確定」と、猫のミルクの「承認待ち」を見比べてください。</p>
+            <details><summary>お店側で承認する方法</summary><p>「お店の管理画面」で「承認待ち」を開き、ミルクの予約を承認します。「お客様の画面」に戻ると、予約の表示が「確定」に変わります。</p></details>
           </div>
-          <a class="go" href="https://agarieyrn-create.github.io/samplesite/trimming/">サイトを見る</a>
+          <a class="go" href="https://agarieyrn-create.github.io/samplesite/trimming/" aria-label="その場で確定する予約と、お店が確認する予約を振り分けのデモを開く">予約デモを試す</a>
         </li>
         <li class="has-thumb" id="work-samplesite-shinkyu">
           <a class="thumb" href="https://agarieyrn-create.github.io/samplesite/shinkyu/" tabindex="-1" aria-hidden="true"><img src="thumbs/samplesite-shinkyu.webp" width="800" height="500" alt="" loading="lazy" decoding="async"></a>
           <div>
             <h3>はり・きゅう整体 ことのは｜鍼灸・整体院の予約システム</h3>
-            <p>メニューと空き時間からの予約、確認コードで入るマイページ、日本語・英語の切り替え、院側の承認や直前変更の確認、予約ブロックまで試せるデモ。Google Apps Script で作ったシステムの画面をそのまま使っています。（架空の治療院）</p>
-            <span class="host">agarieyrn-create.github.io/samplesite/shinkyu</span>
+            <p class="benefit">施術時間に合わせて空き枠を案内</p>
+            <p>鍼灸院のお客様は、希望のコースに必要な時間が空いている枠を選べます。院側は予約を一覧で確認でき、往診などで受け付けられない時間も設定できます。</p>
+            <p class="trial"><strong>まずはここから</strong>コースを選び、「日時を選ぶ」を押します。翌日以降の空き時間を選ぶと、デモ用の入力例を使って予約できます。</p>
+            <details><summary>お店側で承認する方法</summary><p>予約後に「お店の管理画面」を開き、「院長」を選びます。予約した日付と名前を探して承認してください。「マイページ」では予約に使ったメールアドレスで確認できます。データは日付が変わると初期化されます。</p></details>
           </div>
-          <a class="go" href="https://agarieyrn-create.github.io/samplesite/shinkyu/">サイトを見る</a>
+          <a class="go" href="https://agarieyrn-create.github.io/samplesite/shinkyu/" aria-label="施術時間に合わせて空き枠を案内のデモを開く">予約デモを試す</a>
         </li>
       </ul>
     </section>
